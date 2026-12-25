@@ -93,3 +93,11 @@ Periksa frame, konsistensi tokoh, anti 3D, audio, dan teks. Sesudah itu siapkan 
 - Demo satu shot dulu sebelum produksi besar.
 - Musik dan efek suara harus berhak dipakai. Peringatan hak cipta tetap berlaku.
 - Label konten AI mengikuti aturan platform bila video dibuat dengan AI.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk gerakan tokoh datar tetap hidup tanpa melanggar kunci full 2D.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

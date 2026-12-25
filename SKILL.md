@@ -208,3 +208,13 @@ Yang membutuhkan persetujuan:
 ```
 
 Jangan mengklaim video selesai atau bagus sebelum frame dan hasil gerak benar-benar diperiksa.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah gerakan tokoh datar tetap hidup tanpa melanggar kunci full 2D.
+Urutan pilihan awalnya adalah anime.js lalu PixiJS lalu p5.js.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Jangan memakai pendukung ini untuk mengubah stickman menjadi model 3D atau orbit kamera atau render bervolume. Kedalaman hanya tumpang tindih lapisan datar dan bayangan lembut sesuai kunci gaya repo ini.
